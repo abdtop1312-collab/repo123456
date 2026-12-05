@@ -1,0 +1,94 @@
+* {
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    border : 1px solid black;
+    width: 800px;
+    height: 40px;
+}
+
+.box {
+    display: inline-block;
+    border : 2px solid red;
+    width: 40px;
+    height: 40px;
+    margin-top: 20px;
+    
+    position: relative;
+    text-align: center;
+    background-color: rgb(2, 255, 2);  
+    /* left: 100px;
+    top: 100px; */
+}
+#wrapper {
+    border: 20px solid red;
+    /* width: 100vw;
+    height: 100vh;
+    padding: 100px; */
+    position: relative;
+    width: 1000px;
+    height: 1000px;
+}
+
+p {
+    border: 1px solid black;
+    /* margin-top: 20px; */
+    /* display: none; */
+    /* visibility: hidden; */
+    display: inline block;
+    width: 30px;
+    height: 30px;
+    background-color: red;
+    color: white;
+    text-align: center;
+    text-size-adjust: 20px;
+    padding-bottom: 20px;
+    border-radius: 50%;
+    position: absolute;
+    bottom : 60px;
+    left: 60px;
+    /* z-index: -1; */
+     
+}
+#box3
+{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+}
+#box1 {
+    position: relative;
+    /* top: 100px ; */
+    margin-left: 10px;
+}
+.cart {
+    position: relative;
+    left: 90px;
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    margin: 30px;
+
+}
+img {
+    width: 90px;
+    
+}
+.boxes {
+    border: 2px solid grey;
+    width: 500px;
+    height: 500px;
+}
+#box2 {
+    position: sticky;
+    top: 10px;
+}
+#box4 {
+    position : relative;
+    background-color: yellow;
+    left: 20px;
+    z-index: 1;
+}

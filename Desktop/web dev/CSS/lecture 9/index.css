@@ -1,0 +1,56 @@
+/* * {
+    color: orange;
+} */
+
+
+/* span,h1{
+    color:rgb(4, 255, 17);
+}
+.class {
+    color: blue;
+}
+.hello {
+    background-color: darkkhaki;
+}
+#id {
+    color: rgb(255, 0, 0) ;
+    background-color: rgb(0, 245, 37);
+}
+div > p{
+    color: blue;
+} */
+/* a+p {
+    color: orange;
+} */
+/* a~p {
+    color: blue;
+}
+h1:hover {
+    background-color: yellow; 
+}
+.class:hover {
+    background-color: red;
+}
+li:hover {
+    color: red;
+}
+li:first-child {
+    color : green;
+} */
+ /* li:nth-child(2n) {
+    color : green;
+}
+h1::after{
+    content: " sk";
+}
+h1::before {
+    content: "name : sk";
+} */
+h1::first-letter {
+    color: blue;
+    
+}
+::selection{
+    color: brown;
+    background-color: green;
+}

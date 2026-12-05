@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="wrapper">
+        <!-- <h1 >hi mera naam abeed hai</h1>
+        <span>hello</span>
+        <p>hello sagar</p> -->
+        <div class="boxes">
+            <span class="box" id="box1">box 1</span>
+            <span class="box" id="box2">box 2</span>
+            <span class="box" id="box3">box 3</span>
+            <span class="box" id="box4">box 4</span>
+            <span class="box" id="box5">box 5</span>
+        </div>
+    </div>
+    <div class="cart">
+        <img src="data:image/png;base64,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"
+            class="img">
+        <p class="img">100</p>
+    </div>
+    <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore perspiciatis voluptate, consectetur veritatis
+        magnam sapiente vitae. Pariatur, dignissimos explicabo ad, natus libero voluptatum, velit ipsum quod eos fuga
+        cupiditate ullam sint a porro quasi. Nisi, eos voluptates id, molestias dignissimos ad eligendi, quisquam omnis
+        dolorem aspernatur facere iure suscipit quis aliquid excepturi repellendus veritatis quod nulla! Est,
+        consequuntur consectetur. Delectus, pariatur veritatis eum eveniet fuga officia nesciunt, neque numquam quae
+        eius accusamus odit, voluptas quaerat suscipit illum facilis deleniti voluptates laudantium amet repellat
+        recusandae dolorum! Rem fugit sunt, eos ab nulla accusantium! Aliquam quis aspernatur ullam error quam deleniti
+        libero eligendi necessitatibus saepe ab aut culpa, maxime quia, excepturi ad blanditiis consectetur! Ratione
+        quos sequi dolores non omnis esse expedita voluptatum explicabo suscipit numquam? Accusamus, vel! Deleniti, ad.
+        Dolorum enim magni possimus modi et mollitia dolor placeat perspiciatis, vero quia accusantium delectus, hic ut!
+        Tempora ducimus dolor provident, saepe hic autem doloribus porro quam veniam, optio consectetur perspiciatis.
+        Deleniti repellendus cupiditate, quo est, minima molestiae doloremque quasi exercitationem vel harum ad nostrum
+        illum. Est dicta, voluptatem natus fugit tenetur dolores sunt nulla hic a quos molestiae quas ea temporibus
+        dignissimos, voluptatibus vitae voluptatum non earum veniam eius delectus. Maxime reiciendis neque temporibus
+        cum, exercitationem nostrum ipsum ea quia, dolore, fugit suscipit repudiandae fuga laudantium pariatur
+        reprehenderit impedit iure! Deleniti et praesentium dolores eveniet voluptatem accusamus fugit sequi, non
+        consectetur, at dolorum beatae dicta architecto officiis ratione! Consectetur nisi quo enim, maxime error
+        doloremque quam? Accusantium a, minima exercitationem cumque tempora, cupiditate sunt similique placeat quod
+        quasi fuga modi non consequuntur temporibus velit autem distinctio consequatur nobis deserunt et eum! Obcaecati
+        dolorum, ipsam voluptatum quia neque facilis. Aliquam consequuntur porro perferendis vero facere eaque officia
+        molestiae, provident, incidunt, quas iste quos ex exercitationem dolorum magnam non ratione quasi. Alias,
+        deserunt libero?</h4>
+    <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo omnis, tenetur est, ipsum qui doloremque aut, eos
+        eum sit mollitia deserunt. Minima, eius aliquam eveniet ratione corporis quam inventore debitis facere magnam ab
+        tempore consectetur, quia recusandae dolorem vel ea optio doloribus. Ea asperiores ullam, est ab incidunt quam
+        libero assumenda fugit magni provident tempore atque quis architecto enim, totam iste rem ratione sequi quasi
+        accusamus officiis nobis repellendus! Porro saepe laboriosam ad animi nobis quos suscipit, ab accusantium
+        voluptatibus labore alias aliquam provident eos harum recusandae adipisci nisi architecto illum! Veritatis
+        distinctio facere, odio dignissimos reprehenderit sit alias excepturi! Placeat earum perspiciatis repellat
+        commodi? Debitis distinctio incidunt sint, obcaecati saepe quo aperiam, quam est esse ab unde impedit odit iusto
+        enim cupiditate voluptates laudantium possimus vel soluta dicta corporis architecto odio maxime. Non autem
+        officia omnis nesciunt nam libero laboriosam quam molestias, magnam ex facere odit quas natus incidunt soluta,
+        voluptatum ipsa et quaerat numquam. Debitis enim ad, nisi, consectetur quae reprehenderit, praesentium ipsum
+        placeat architecto tempora esse explicabo? Fugiat laudantium quis reprehenderit ut officiis similique sint
+        numquam! Doloribus quisquam praesentium, exercitationem, inventore iure minus eum harum facere repellendus et
+        quia reprehenderit? Eos autem doloribus quaerat a ratione quae magnam debitis tempore provident voluptas qui
+        quibusdam aliquid illum commodi ex itaque, sapiente et eligendi! Aut provident, molestiae odit sed reiciendis
+        magnam suscipit! Ex, cupiditate! Dolorum assumenda, accusantium laborum accusamus necessitatibus quis natus
+        placeat praesentium alias temporibus aliquam tempora laudantium reprehenderit nemo nulla eaque quas, iure
+        aliquid ullam? Illum placeat amet at voluptatibus rerum. Nesciunt perspiciatis mollitia culpa voluptatem beatae?
+        Velit ipsum magni repellendus autem culpa consequatur quae corrupti maiores iure! Aliquam laboriosam repellat
+        blanditiis architecto ad consequatur quod, non quibusdam magni doloribus tempore. Soluta quod alias impedit
+        vitae, qui possimus reprehenderit a inventore voluptas accusamus fugit quaerat, consectetur dolorem.</h4>
+
+</body>
+
+</html>

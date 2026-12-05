@@ -1,0 +1,49 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.wrapper {
+    /* border: 1px solid black; */
+    /* width: 50%; */
+    /* margin : auto; */
+    display: flex;
+     /* flex-direction: column; column is cross axis and main axis(x) is row */
+     /* flex-direction: row-reverse; */
+     /* flex-direction: column-reverse; */
+     flex-direction: row;
+     border: 3px solid red;
+     height: 100vh;
+     /* justify-content: space-around; main axis*/
+     /* justify-content: space-between; */
+     /* justify-content: start; */
+     /* justify-content: end; */
+     /* justify-content: center; */
+     /* justify-content: space-evenly; */
+     /* align-items: center;cross axis */
+     /* align-items: center; */
+     /* align-items: start; */
+     gap: 10px;
+     /* flex-wrap: wrap; */
+     /* padding-left: 40px; */
+    /* align-content: center; */
+   text-align: center;
+
+}
+.card {
+    width: 1000px;
+    height: 100px;
+    background-color: aqua;
+    border: 1px solid black;
+    /* display: inline-block; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card2 {
+    align-self: center;
+     /* background-color: aqua;
+    border: 1px solid black;
+    width: 100px;
+    height: 100px; */
+}

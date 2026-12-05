@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="hw2.css">
+</head>
+
+<body class="wrapper">
+    <h1>petes pizza delivery</h1>
+    <h2>online order form</h2>
+    <p>required feids</p>
+    <form action="">
+        <fieldset>
+            <table>
+
+                <legend>customer details</legend>
+                <tr>
+                    <td><label for="name">Name</label></td>
+                    <td><input type="text" id="name"></td>
+                </tr>
+                <tr>
+                    <td><label for="address">Address</label></td>
+                    <td><input type="text" id="address"></td>
+                </tr>
+                <tr>
+                    <td><label for="city">Town City</label></td>
+                    <td><input type="text" id="city"></td>
+                </tr>
+                <tr>
+                    <td><label for="post">PostCode</label>
+                    </td>
+                    <td><input type="text" id="post"></td>
+                </tr>
+                <tr>
+                    <td><label for="tel">Tel</label></td>
+                    <td><input type="number" id="tel"></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email</label></td>
+                    <td><input type="email" id="email"></td>
+                </tr>
+
+            </table>
+        </fieldset>
+    </form>
+
+    <table>
+        <tr>
+            <td>
+                <fieldset>
+                    <legend>topping</legend>
+
+                    <input type="radio" id="m" name="m">
+                    <label for="m">Margherita</label>
+                    <br>
+                    <input type="radio" id="f" name="m">
+                    <label for="f">Four Seasons</label>
+                    <br>
+                    <input type="radio" id="e" name="m">
+                    <label for="e">Meat Feast</label>
+                    <br><br>
+                </fieldset>
+            </td>
+            <td>
+                <fieldset>
+                    <legend>Size</legend>
+
+                    <input type="radio" id="s" name="s">
+                    <label for="s" >small</label>
+                    <br>
+                    <input type="radio" id="m" name="s">
+                    <label for="m">medium</label>
+                    <br>
+                    <input type="radio" id="l" name="s">
+                    <label for="l">large</label>
+                    <br><br>
+                </fieldset>
+            </td>
+            <td>
+                <fieldset>
+                            <legend>Extras</legend>
+                        
+                        <input type="checkbox" id="m" name="e">
+                        <label for="m">Mushrooms</label>
+                        <br>
+                         <input type="checkbox" id="g" name="g">
+                        <label for="g">Green peppers</label>
+                        <br>
+                         <input type="checkbox" id="a" name="m">
+                        <label for="a">Anchovies</label>
+                        <br>
+                         <input type="checkbox" id="n" name="n">
+                        <label for="n">Extra cheese</label>
+                        <br>
+                        </fieldset>
+            </td>
+        </tr>
+    </table>
+    <fieldset>
+        <legend>Delivery</legend>
+        <label for="time">perfered time : </label>
+        <input type="time">
+        <br><br>
+        <label for="inst">Delivery Instructions</label>
+        <br><br>
+        <textarea name="delivery" id="inst" cols="100" rows="5"></textarea>
+    </fieldset>
+
+
+
+
+</body>
+
+</html>

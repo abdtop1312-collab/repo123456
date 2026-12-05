@@ -1,0 +1,39 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#flexcontainer {
+    display: flex;
+    flex-direction: row;
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column-reverse; */
+    min-height: 50vh;
+    width: 50vw;
+    border: 1px solid red;
+    margin: auto;
+    /* justify-content: flex-end; */
+    justify-content: center;
+    align-items: center;
+    /* justify-content: center;
+    align-items: center; */
+    flex-wrap: wrap;
+    gap: 10px;
+    /* overflow: scroll; */
+    
+}
+
+.flexitems {
+    background-color: aqua;
+    border: 1px solid black;
+    /* width: 100px; */
+    height: 100px;
+    /* flex-grow: 1; */
+    /* flex-shrink: 1;
+    flex-basis: 100px;*/
+    /* flex: 1 1 100px; */
+    flex: 1;
+
+
+}
