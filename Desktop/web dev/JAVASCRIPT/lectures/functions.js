@@ -59,3 +59,24 @@
 // };
 
 // console.log(add(4,5));
+
+// function negtopos(num)
+// {
+//     return num*-1;
+// }
+// let postive = negtopos(-10);
+// console.log(postive);
+// let pos = Math.abs(-10); 
+// console.log(pos);
+// console.log(Math.round(5.5));
+// console.log(Math.ceil(4.1)); //5
+// console.log(Math.floor(5.6)); //5
+// console.log(Math.random()); // 0 to 1 (1 is excluded) => [0,1)
+
+// let min = 1;
+// let max = 6;
+// let result = Math.floor(Math.random() * (max-min+1))+min;
+// console.log(result);
+
+console.log("39");
+console.log(Number.parseInt("39"));
