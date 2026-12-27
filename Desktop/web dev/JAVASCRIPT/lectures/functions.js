@@ -78,5 +78,9 @@
 // let result = Math.floor(Math.random() * (max-min+1))+min;
 // console.log(result);
 
-console.log("39");
-console.log(Number.parseInt("39"));
+// console.log("39");
+// console.log(Number.parseInt("39"));
+console.log(Date.now());
+console.log(new Date().getDay());
+console.log(new Date().getMonth());
+
